@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy | ViboTech{% endblock %}
+{% block meta_description %}Learn how ViboTech handles and protects your data when you use our website and services.{% endblock %}
+
+{% block content %}
+<section class="py-16 bg-white">
+  <div class="max-w-3xl mx-auto px-4">
+    <h1 class="text-3xl font-bold mb-4">Privacy Policy</h1>
+    <p class="text-xs text-slate-500 mb-8">
+      Last updated: {{ year }}
+    </p>
+
+    <div class="space-y-6 text-sm text-slate-700">
+      <p>
+        ViboTech (“we”, “us”, or “our”) respects your privacy. This policy explains what information we
+        collect when you use our website and contact us, and how we use and protect that information.
+      </p>
+
+      <div>
+        <h2 class="font-semibold mb-2">Information we collect</h2>
+        <p class="mb-2">
+          We may collect information that you choose to provide directly, such as:
+        </p>
+        <ul class="list-disc list-inside space-y-1">
+          <li>Name and contact details (like email and phone number)</li>
+          <li>Company name and role</li>
+          <li>Details you share in contact forms or emails about your project or needs</li>
+        </ul>
+        <p class="mt-2">
+          We may also collect basic technical information automatically (such as IP address, browser type,
+          and pages visited) to help us understand how our website is used.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-semibold mb-2">How we use your information</h2>
+        <p class="mb-2">We use the information we collect to:</p>
+        <ul class="list-disc list-inside space-y-1">
+          <li>Respond to your inquiries and provide requested services</li>
+          <li>Communicate about projects, proposals, or support</li>
+          <li>Improve our website and offerings</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="font-semibold mb-2">Sharing your information</h2>
+        <p>
+          We do not sell your personal information. We may share it with trusted service providers
+          (such as hosting, email, or analytics providers) that help us operate our business,
+          under appropriate safeguards.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-semibold mb-2">Data security</h2>
+        <p>
+          We take reasonable measures to protect the information we collect. However, no method of
+          transmission or storage is 100% secure, so we cannot guarantee absolute security.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-semibold mb-2">Your choices</h2>
+        <p>
+          If you would like to update or delete information you’ve shared with us, or have questions
+          about this policy, you can contact us at:
+        </p>
+        <p class="mt-1">
+          <a href="mailto:contact@yourcompany.com" class="text-indigo-700 hover:underline">
+            contact@yourcompany.com
+          </a>
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-semibold mb-2">Changes to this policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. We will post the updated version on this page
+          with a revised “Last updated” date.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

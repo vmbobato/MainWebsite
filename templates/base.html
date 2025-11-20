@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>{% block title %}ViboTech | Managed IT, Software, Cloud & AI{% endblock %}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="{% block meta_description %}Managed IT, software, cloud, data, and AI solutions for small businesses and startups.{% endblock %}"
+  />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ViboTech">
+  <meta property="og:title" content="{% block og_title %}ViboTech | Managed IT, Software, Cloud & AI{% endblock %}">
+  <meta property="og:description" content="{% block og_description %}Managed IT, software, cloud, data, and AI solutions for small businesses and startups.{% endblock %}">
+  <!-- TODO: create this image in static/images/og-image.png -->
+  <meta property="og:image" content="{{ url_for('static', filename='images/og-image.png') }}">
+  <meta property="og:url" content="{{ request.url }}">
+
+  <!-- Twitter (optional, nice for previews) -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{% block twitter_title %}ViboTech | Managed IT, Software, Cloud & AI{% endblock %}">
+  <meta name="twitter:description" content="{% block twitter_description %}Managed IT, software, cloud, data, and AI solutions for small businesses and startups.{% endblock %}">
+  <meta name="twitter:image" content="{{ url_for('static', filename='images/og-image.png') }}">
+
+  <!-- Favicon -->
+  <!-- TODO: drop a favicon.png in static/images/ -->
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/favicon.png') }}">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Small global styles -->
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  {% set current = request.endpoint %}
+
+  <!-- Top Nav -->
+  <header class="bg-white shadow-sm sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <img
+          src="{{ url_for('static', filename='images/logo_no_words.png') }}" 
+          alt="ViboTech Logo"
+          class="w-9 h-9 object-contain"
+        />
+        <img
+          src="{{ url_for('static', filename='images/logo_name.png') }}" 
+          alt="ViboTech Wordmark"
+          class="h-7 object-contain"
+        />
+      </div>
+
+      <!-- Desktop nav -->
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a
+          href="{{ url_for('home') }}"
+          class="{% if current == 'home' %}text-indigo-600 font-semibold{% else %}text-slate-700 hover:text-indigo-600{% endif %}"
+        >
+          Home
+        </a>
+        <a
+          href="{{ url_for('services') }}"
+          class="{% if current == 'services' %}text-indigo-600 font-semibold{% else %}text-slate-700 hover:text-indigo-600{% endif %}"
+        >
+          Services
+        </a>
+        <a
+          href="{{ url_for('case_studies') }}"
+          class="{% if current == 'case_studies' %}text-indigo-600 font-semibold{% else %}text-slate-700 hover:text-indigo-600{% endif %}"
+        >
+          Case Studies
+        </a>
+        <a
+          href="{{ url_for('blog') }}"
+          class="{% if current == 'blog' or current == 'blog_post' %}text-indigo-600 font-semibold{% else %}text-slate-700 hover:text-indigo-600{% endif %}"
+        >
+          Blog
+        </a>
+        <a
+          href="{{ url_for('about') }}"
+          class="{% if current == 'about' %}text-indigo-600 font-semibold{% else %}text-slate-700 hover:text-indigo-600{% endif %}"
+        >
+          About
+        </a>
+        <a
+          href="{{ url_for('contact') }}"
+          class="px-4 py-2 rounded-full text-sm font-medium
+                 {% if current == 'contact' %}bg-indigo-700 text-white{% else %}bg-indigo-600 text-white hover:bg-indigo-700{% endif %}"
+        >
+          Schedule a Consultation
+        </a>
+      </nav>
+
+      <!-- Mobile menu button -->
+      <button
+        id="mobile-menu-toggle"
+        class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-slate-200"
+        aria-label="Toggle navigation"
+      >
+        <span id="mobile-menu-icon" class="text-xl">☰</span>
+      </button>
+    </div>
+
+    <!-- Mobile nav dropdown -->
+    <nav
+      id="mobile-menu"
+      class="md:hidden bg-white border-t border-slate-200 px-4 pb-4 space-y-2 hidden"
+    >
+      <a
+        href="{{ url_for('home') }}"
+        class="block text-sm py-1
+               {% if current == 'home' %}text-indigo-600 font-semibold{% else %}text-slate-700 hover:text-indigo-600{% endif %}"
+      >
+        Home
+      </a>
+      <a
+        href="{{ url_for('services') }}"
+        class="block text-sm py-1
+               {% if current == 'services' %}text-indigo-600 font-semibold{% else %}text-slate-700 hover:text-indigo-600{% endif %}"
+      >
+        Services
+      </a>
+      <a
+        href="{{ url_for('case_studies') }}"
+        class="block text-sm py-1
+               {% if current == 'case_studies' %}text-indigo-600 font-semibold{% else %}text-slate-700 hover:text-indigo-600{% endif %}"
+      >
+        Case Studies
+      </a>
+      <a
+        href="{{ url_for('blog') }}"
+        class="block text-sm py-1
+               {% if current == 'blog' or current == 'blog_post' %}text-indigo-600 font-semibold{% else %}text-slate-700 hover:text-indigo-600{% endif %}"
+      >
+        Blog
+      </a>
+      <a
+        href="{{ url_for('about') }}"
+        class="block text-sm py-1
+               {% if current == 'about' %}text-indigo-600 font-semibold{% else %}text-slate-700 hover:text-indigo-600{% endif %}"
+      >
+        About
+      </a>
+      <a
+        href="{{ url_for('contact') }}"
+        class="block text-sm py-2 mt-2 text-center rounded-full
+               {% if current == 'contact' %}bg-indigo-700 text-white{% else %}bg-indigo-600 text-white hover:bg-indigo-700{% endif %}"
+      >
+        Schedule a Consultation
+      </a>
+    </nav>
+  </header>
+
+  <!-- Page content -->
+  {% block content %}{% endblock %}
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 text-sm mt-12">
+    <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between gap-3">
+      <p>© {{ year }} ViboTech. All rights reserved.</p>
+      <div class="flex gap-4">
+        <a href="{{ url_for('privacy') }}" class="hover:text-white">Privacy Policy</a>
+        <a href="{{ url_for('terms') }}" class="hover:text-white">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile nav script -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const btn = document.getElementById("mobile-menu-toggle");
+      const menu = document.getElementById("mobile-menu");
+      const icon = document.getElementById("mobile-menu-icon");
+      if (!btn || !menu || !icon) return;
+
+      btn.addEventListener("click", () => {
+        const isHidden = menu.classList.contains("hidden");
+        if (isHidden) {
+          menu.classList.remove("hidden");
+          icon.textContent = "✕";
+        } else {
+          menu.classList.add("hidden");
+          icon.textContent = "☰";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

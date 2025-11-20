@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+
+{% block title %}Blog & Resources | ViboTech{% endblock %}
+{% block meta_description %}
+Articles and resources on managed IT, custom software, cloud, data, and AI for small businesses and startups.
+{% endblock %}
+
+{% block content %}
+
+<!-- Hero -->
+<section class="bg-gradient-to-br from-slate-900 to-indigo-700 text-white">
+  <div class="max-w-4xl mx-auto px-4 py-16 md:py-20">
+    <p class="text-xs font-semibold tracking-[0.25em] text-indigo-200 mb-3 uppercase">
+      BLOG &amp; RESOURCES
+    </p>
+    <h1 class="text-3xl md:text-4xl font-bold leading-tight mb-4">
+      Practical guides on IT, software, cloud, data, and AI.
+    </h1>
+    <p class="text-indigo-100 text-sm md:text-base max-w-2xl">
+      No fluff. Just clear explanations, checklists, and ideas to help owners and teams make better technology decisions.
+    </p>
+  </div>
+</section>
+
+<!-- Category filters (static for now) -->
+<section class="py-8 bg-white border-b border-slate-200">
+  <div class="max-w-5xl mx-auto px-4 flex flex-wrap gap-2 text-xs md:text-sm">
+    <span class="text-slate-500 mr-2 mb-1">Browse by topic:</span>
+    <button class="px-3 py-1 rounded-full border border-slate-300 bg-slate-50 text-slate-700 text-xs">
+      All
+    </button>
+    <button class="px-3 py-1 rounded-full border border-slate-200 text-slate-600 hover:border-indigo-400 hover:text-indigo-700 text-xs">
+      Managed IT
+    </button>
+    <button class="px-3 py-1 rounded-full border border-slate-200 text-slate-600 hover:border-indigo-400 hover:text-indigo-700 text-xs">
+      Custom Software
+    </button>
+    <button class="px-3 py-1 rounded-full border border-slate-200 text-slate-600 hover:border-indigo-400 hover:text-indigo-700 text-xs">
+      Cloud &amp; DevOps
+    </button>
+    <button class="px-3 py-1 rounded-full border border-slate-200 text-slate-600 hover:border-indigo-400 hover:text-indigo-700 text-xs">
+      Data &amp; AI
+    </button>
+    <button class="px-3 py-1 rounded-full border border-slate-200 text-slate-600 hover:border-indigo-400 hover:text-indigo-700 text-xs">
+      For Owners
+    </button>
+  </div>
+</section>
+
+<!-- Blog list -->
+<section class="py-16 bg-slate-50">
+  <div class="max-w-5xl mx-auto px-4 space-y-10">
+
+    <!-- Section intro -->
+    <div class="max-w-3xl">
+      <h2 class="text-xl md:text-2xl font-bold mb-3">Recent articles</h2>
+      <p class="text-slate-600 text-sm md:text-base">
+        Start here if you’re exploring how to level up your IT, reduce manual work with software and automation,
+        or understand where AI fits into your business.
+      </p>
+    </div>
+
+    <!-- Posts grid -->
+    <div class="grid md:grid-cols-3 gap-6">
+      {% for post in posts %}
+      <article class="bg-white border border-slate-200 rounded-2xl p-5 flex flex-col">
+        {% if post.category %}
+          <p class="text-[11px] font-semibold text-indigo-600 uppercase mb-2">
+            {{ post.category }}
+          </p>
+        {% endif %}
+
+        <h3 class="font-semibold text-sm md:text-base mb-2">
+          {{ post.title }}
+        </h3>
+
+        {% if post.summary %}
+          <p class="text-xs text-slate-600 mb-3">
+            {{ post.summary }}
+          </p>
+        {% endif %}
+
+        <p class="text-[11px] text-slate-400 mb-4">
+          {% if post.date %}{{ post.date }}{% endif %}
+          {% if post.read_time %}{% if post.date %} • {% endif %}{{ post.read_time }}{% endif %}
+        </p>
+
+        <a
+          href="{{ url_for('blog_post', slug=post.slug) }}"
+          class="mt-auto inline-flex items-center text-xs font-semibold text-indigo-700 hover:text-indigo-900"
+        >
+          Read article
+          <span class="ml-1">→</span>
+        </a>
+      </article>
+      {% endfor %}
+    </div>
+
+    <!-- Newsletter / CTA -->
+    <div class="mt-10 max-w-3xl bg-white border border-slate-200 rounded-2xl p-6 md:p-7">
+      <div class="md:flex items-center justify-between gap-6">
+        <div class="mb-4 md:mb-0">
+          <h3 class="font-semibold text-sm md:text-base mb-1">Get new articles in your inbox.</h3>
+          <p class="text-xs md:text-sm text-slate-600">
+            Occasional emails with new posts and practical tips. No spam, no hard sells.
+          </p>
+        </div>
+        <form class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+          <input
+            type="email"
+            placeholder="you@company.com"
+            class="flex-1 rounded-full px-3 py-2 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          />
+          <button
+            type="button"
+            class="px-4 py-2 rounded-full bg-indigo-600 text-white text-xs md:text-sm font-semibold hover:bg-indigo-700"
+          >
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}

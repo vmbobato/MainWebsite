@@ -1,0 +1,167 @@
+{% extends "base.html" %}
+
+{% block title %}Your Company Name | Managed IT & Software Solutions{% endblock %}
+{% block meta_description %}
+Managed IT services, custom software, cloud, data solutions, and AI integration for small businesses and startups.
+{% endblock %}
+
+{% block content %}
+
+  <!-- Contact Hero -->
+  <section class="bg-gradient-to-br from-indigo-700 to-slate-900 text-white">
+    <div class="max-w-4xl mx-auto px-4 py-16 md:py-20">
+      <p class="text-xs font-semibold tracking-[0.25em] text-indigo-200 mb-3 uppercase">
+        CONTACT
+      </p>
+      <h1 class="text-3xl md:text-4xl font-bold leading-tight mb-4">
+        Let’s talk about your IT, software, and AI plans.
+      </h1>
+      <p class="text-indigo-100 text-sm md:text-base max-w-2xl">
+        Whether you have a specific project in mind or just know that “something needs to improve,”
+        we’re happy to jump on a quick call and help you sort through options.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Content -->
+  <section class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-start">
+
+      <!-- Contact Info -->
+      <div>
+        <h2 class="text-xl md:text-2xl font-bold mb-4">Get in touch</h2>
+        <p class="text-slate-700 mb-6 text-sm md:text-base">
+          Reach out using the form or contact us directly. We typically respond within one business day.
+        </p>
+
+        <div class="space-y-5 text-sm text-slate-700">
+          <div>
+            <p class="text-xs font-semibold text-slate-500 uppercase mb-1">Email</p>
+            <!-- TODO: replace with your real business email -->
+            <a href="mailto:contact@yourcompany.com" class="text-indigo-700 hover:underline">
+              contact@yourcompany.com
+            </a>
+          </div>
+
+          <div>
+            <p class="text-xs font-semibold text-slate-500 uppercase mb-1">Phone</p>
+            <!-- TODO: replace with your real phone number -->
+            <a href="tel:+15551234567" class="text-indigo-700 hover:underline">
+              (555) 123-4567
+            </a>
+          </div>
+
+          <div>
+            <p class="text-xs font-semibold text-slate-500 uppercase mb-1">General availability</p>
+            <p>Monday – Friday, 9:00 AM – 5:00 PM (CT)</p>
+          </div>
+
+          <div>
+            <p class="text-xs font-semibold text-slate-500 uppercase mb-1">Typical inquiries</p>
+            <ul class="space-y-1">
+              <li>• Setting up or improving managed IT support</li>
+              <li>• Planning a custom software or SaaS project</li>
+              <li>• Cloud migration or infrastructure cleanup</li>
+              <li>• Data analytics and AI automation ideas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 md:p-7">
+        <h2 class="text-lg md:text-xl font-semibold mb-3">Send us a message</h2>
+        <p class="text-slate-600 text-xs md:text-sm mb-5">
+          Tell us a bit about your team and what you’re looking for. We’ll follow up by email to schedule
+          a call or ask for more details if needed.
+        </p>
+
+        <!-- For now this is a static form.
+             Later you can point action="" to a Flask route and handle POST. -->
+        <form method="post" action="{{ url_for('contact_submit') }}">
+          <div class="grid md:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label class="block text-xs font-medium mb-1">Name</label>
+              <input
+                type="text"
+                name="name"
+                required
+                class="w-full rounded-lg px-3 py-2 text-slate-900 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                placeholder="Your name"
+              />
+            </div>
+            <div>
+              <label class="block text-xs font-medium mb-1">Email</label>
+              <input
+                type="email"
+                name="email"
+                required
+                class="w-full rounded-lg px-3 py-2 text-slate-900 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                placeholder="you@company.com"
+              />
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label class="block text-xs font-medium mb-1">Company</label>
+              <input
+                type="text"
+                name="company"
+                class="w-full rounded-lg px-3 py-2 text-slate-900 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                placeholder="Company name"
+              />
+            </div>
+            <div>
+              <label class="block text-xs font-medium mb-1">What do you need help with?</label>
+              <select
+                name="topic"
+                class="w-full rounded-lg px-3 py-2 text-slate-900 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+              >
+                <option value="managed-it">Managed IT &amp; Support</option>
+                <option value="software">Custom Software / SaaS</option>
+                <option value="cloud">Cloud / DevOps</option>
+                <option value="data-ai">Data &amp; AI Solutions</option>
+                <option value="website">New website</option>
+                <option value="not-sure">Not sure yet</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <label class="block text-xs font-medium mb-1">How can we help?</label>
+            <textarea
+              name="message"
+              rows="4"
+              required
+              class="w-full rounded-lg px-3 py-2 text-slate-900 text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+              placeholder="Tell us about your current setup, challenges, goals, or timelines."
+            ></textarea>
+          </div>
+
+          <div class="mb-4">
+            <label class="inline-flex items-center gap-2 text-xs text-slate-600">
+              <input type="checkbox" name="newsletter" class="rounded border-slate-300" />
+              <span>I'd like occasional updates about new services and resources.</span>
+            </label>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-full bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700"
+          >
+            Submit message
+          </button>
+
+          <p class="mt-3 text-[11px] text-slate-500">
+            We respect your inbox. No spam, no selling your data — ever.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+{% endblock %}
+
+</body>
+</html>

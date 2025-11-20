@@ -1,0 +1,593 @@
+{% extends "base.html" %}
+
+{% block title %}Your Company Name | Managed IT & Software Solutions{% endblock %}
+{% block meta_description %}
+Managed IT services, custom software, cloud, data solutions, and AI integration for small businesses and startups.
+{% endblock %}
+
+{% block content %}
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-indigo-600 to-slate-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="text-xs font-semibold tracking-[0.25em] text-indigo-200 mb-3 uppercase">
+          Managed IT • Custom Software • Data &amp; AI
+        </p>
+        <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-4">
+          Get IT, software, and AI off your plate so you can focus on growth.
+        </h1>
+        <p class="text-indigo-100 mb-6 max-w-xl">
+          We design, build, and manage the technology behind your business – from secure infrastructure
+          and custom apps to data pipelines and AI automations.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a
+            href="#contact"
+            class="px-5 py-3 rounded-full bg-white text-indigo-700 font-semibold hover:bg-indigo-100 text-sm"
+          >
+            Book a Free Discovery Call
+          </a>
+          <a
+            href="{{ url_for('services') }}"
+            class="px-5 py-3 rounded-full border border-indigo-200 text-sm hover:bg-indigo-50"
+          >
+            Explore Services
+          </a>
+        </div>
+        <p class="mt-4 text-xs text-indigo-200">
+          Supporting small businesses, professional services, and startups across Texas and beyond.
+        </p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-6 md:p-8">
+        <h2 class="text-lg font-semibold mb-3">What we can handle for you</h2>
+        <ul class="space-y-3 text-sm">
+          <li class="flex gap-3">
+            <span class="mt-1 w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Managed IT support and device management</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="mt-1 w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Custom SaaS and web apps tailored to your workflows</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="mt-1 w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Cloud migration, automation, and infrastructure management</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="mt-1 w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Secure, high-converting business websites &amp; portals</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="mt-1 w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Data analytics dashboards and reporting for your KPIs</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="mt-1 w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>AI integration to automate routine tasks and decisions</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Challenges -->
+  <section id="challenges" class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-bold mb-3">
+        Without the right IT and software, small problems become big ones.
+      </h2>
+      <p class="text-slate-600 mb-8">
+        Most small businesses don’t have time to think about IT strategy, data, or AI.
+        They just feel the pain when things break or the team is stuck in manual work.
+      </p>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <p class="font-semibold mb-1">IT distractions slow everything down.</p>
+          <p class="text-sm text-slate-600">
+            You and your team spend time troubleshooting logins, devices, and tools instead of serving clients.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <p class="font-semibold mb-1">Manual processes don’t scale.</p>
+          <p class="text-sm text-slate-600">
+            Copy-pasting between spreadsheets and systems leads to errors, delays, and frustrated employees.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <p class="font-semibold mb-1">Security becomes an afterthought.</p>
+          <p class="text-sm text-slate-600">
+            As you grow, access control, backups, and monitoring get more complex – and more important.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <p class="font-semibold mb-1">Opportunities for data &amp; AI are missed.</p>
+          <p class="text-sm text-slate-600">
+            Valuable data sits unused instead of powering automations, dashboards, and better decisions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-16 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-bold mb-2">
+        IT, software, data &amp; AI handled end-to-end.
+      </h2>
+      <p class="text-slate-600 mb-8 max-w-2xl">
+        Choose a partner that can design, build, deploy, and maintain your technology stack –
+        from infrastructure to data pipelines and AI automation – so you can stay focused on running the business.
+      </p>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Managed IT -->
+        <div class="p-6 border border-slate-200 rounded-2xl bg-white">
+          <h3 class="font-semibold text-lg mb-2">Managed IT Services</h3>
+          <p class="text-sm text-slate-600 mb-3">
+            Proactive monitoring, updates, and support for your devices, users, and core systems.
+          </p>
+          <ul class="text-sm text-slate-600 space-y-1">
+            <li>• Endpoint and device management</li>
+            <li>• User onboarding/offboarding</li>
+            <li>• Patch management and updates</li>
+            <li>• Helpdesk &amp; remote support</li>
+          </ul>
+        </div>
+
+        <!-- Custom Software -->
+        <div class="p-6 border border-slate-200 rounded-2xl bg-white">
+          <h3 class="font-semibold text-lg mb-2">Custom Software &amp; SaaS</h3>
+          <p class="text-sm text-slate-600 mb-3">
+            Purpose-built applications that match the way your business actually works.
+          </p>
+          <ul class="text-sm text-slate-600 space-y-1">
+            <li>• Internal tooling &amp; automation</li>
+            <li>• Client portals &amp; dashboards</li>
+            <li>• API integrations with your existing tools</li>
+            <li>• Secure authentication and access control</li>
+          </ul>
+        </div>
+
+        <!-- Cloud & DevOps -->
+        <div class="p-6 border border-slate-200 rounded-2xl bg-white">
+          <h3 class="font-semibold text-lg mb-2">Cloud &amp; DevOps</h3>
+          <p class="text-sm text-slate-600 mb-3">
+            Modern, scalable infrastructure in AWS/Azure tailored for small teams.
+          </p>
+          <ul class="text-sm text-slate-600 space-y-1">
+            <li>• Cloud architecture &amp; cost optimization</li>
+            <li>• CI/CD pipelines for your apps</li>
+            <li>• Backups, monitoring, and logging</li>
+            <li>• Security best practices baked in</li>
+          </ul>
+        </div>
+
+        <!-- Data & AI -->
+        <div class="p-6 border border-slate-200 rounded-2xl bg-white">
+          <h3 class="font-semibold text-lg mb-2">Data Solutions &amp; AI Integration</h3>
+          <p class="text-sm text-slate-600 mb-3">
+            Turn your data into decisions with practical analytics and AI embedded into your tools.
+          </p>
+          <ul class="text-sm text-slate-600 space-y-1">
+            <li>• Data pipelines and cleaning for your existing systems</li>
+            <li>• Business dashboards for finance, ops, and marketing</li>
+            <li>• AI-assisted workflows (email, documents, alerts)</li>
+            <li>• Integration of ML/AI models into your apps and processes</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-bold mb-2">A simple process, from idea to launch.</h2>
+      <p class="text-slate-600 mb-8">
+        We keep things straightforward and transparent, whether you need a new website, a SaaS platform,
+        or fully managed IT.
+      </p>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 bg-slate-50 border border-slate-200 rounded-2xl">
+          <p class="text-xs font-semibold text-indigo-600 mb-1">STEP 1</p>
+          <h3 class="font-semibold mb-2">Discovery &amp; Strategy</h3>
+          <p class="text-sm text-slate-600">
+            We learn your business, map your processes, and define what success looks like in plain language.
+          </p>
+        </div>
+        <div class="p-6 bg-slate-50 border border-slate-200 rounded-2xl">
+          <p class="text-xs font-semibold text-indigo-600 mb-1">STEP 2</p>
+          <h3 class="font-semibold mb-2">Design &amp; Build</h3>
+          <p class="text-sm text-slate-600">
+            We architect and implement your solution using modern, secure technologies — with your feedback along the way.
+          </p>
+        </div>
+        <div class="p-6 bg-slate-50 border border-slate-200 rounded-2xl">
+          <p class="text-xs font-semibold text-indigo-600 mb-1">STEP 3</p>
+          <h3 class="font-semibold mb-2">Launch &amp; Support</h3>
+          <p class="text-sm text-slate-600">
+            We go live, monitor, and support your systems so they stay fast, secure, and reliable as you grow.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section id="industries" class="py-16 bg-slate-50">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-bold mb-2">Built for small businesses &amp; startups.</h2>
+      <p class="text-slate-600 mb-8">
+        Whether you’re a professional service firm, a medical billing company, or a tech startup,
+        we adapt our solutions to your industry and compliance needs.
+      </p>
+      <div class="grid md:grid-cols-3 gap-4 text-sm text-slate-700">
+        <div class="p-5 border border-slate-200 rounded-2xl bg-white">
+          <h3 class="font-semibold mb-1">Professional Services</h3>
+          <p>Accounting, legal, consulting, agencies, and more.</p>
+        </div>
+        <div class="p-5 border border-slate-200 rounded-2xl bg-white">
+          <h3 class="font-semibold mb-1">Healthcare &amp; Billing</h3>
+          <p>Medical billing, small practices, and compliance-focused teams.</p>
+        </div>
+        <div class="p-5 border border-slate-200 rounded-2xl bg-white">
+          <h3 class="font-semibold mb-1">SaaS &amp; Startups</h3>
+          <p>Early-stage teams that need to move fast without breaking things.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Partner / Stats -->
+  <section class="py-12 bg-slate-900 text-white">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-2xl font-bold mb-2">Why partner with us?</h2>
+      <p class="text-slate-200 mb-8">
+        A technical partner who understands IT, software, and AI — and can explain it in plain English.
+      </p>
+      <p class="text-slate-200 mb-8">
+        Check some of our case studies <a href="{{ url_for('case_studies') }}" class="hover:text-indigo-600">here</a>.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm">
+        <div>
+          <p class="text-3xl font-semibold mb-1">24/7</p>
+          <p class="text-slate-300">Monitoring &amp; support options</p>
+        </div>
+        <div>
+          <p class="text-3xl font-semibold mb-1">X+</p>
+          <p class="text-slate-300">Projects delivered for small teams</p>
+        </div>
+        <div>
+          <p class="text-3xl font-semibold mb-1">Y%</p>
+          <p class="text-slate-300">Average reduction in manual work</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack Strip -->
+  <section class="py-10 bg-white">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <p class="text-xs font-semibold tracking-[0.25em] text-slate-500 uppercase mb-4">
+        POWERED BY MODERN TOOLS
+      </p>
+      <div class="flex flex-wrap justify-center gap-6 opacity-80 text-sm text-slate-600">
+        <span>AWS</span>
+        <span>Azure</span>
+        <span>PostgreSQL</span>
+        <span>Docker</span>
+        <span>OpenAI</span>
+        <span>GitHub</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews / Testimonials Carousel -->
+  <section id="reviews" class="py-16 bg-white">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="text-2xl md:text-3xl font-bold mb-2">What Our Clients Say</h2>
+      <p class="text-slate-600 mb-8">
+        Early clients trust us to handle their IT, software, and data &amp; AI projects from idea to launch.
+      </p>
+
+      <!-- Compact centered card -->
+      <div class="max-w-2xl mx-auto bg-slate-50 border border-slate-200 rounded-2xl px-6 py-8">
+        <!-- Viewport -->
+        <div class="overflow-hidden">
+          <!-- Track -->
+          <div id="testimonial-track" class="flex transition-transform duration-500 ease-out">
+
+            <!-- Slide 1 -->
+            <div class="min-w-full">
+              <div class="flex justify-center text-amber-400 text-base mb-2">★★★★★</div>
+              <p class="text-slate-800 italic text-base md:text-lg mb-4">
+                “Placeholder review. They took the time to understand our business and built a custom system
+                that automated hours of manual data entry every week.”
+              </p>
+              <p class="text-sm text-slate-600 mb-5">
+                The new workflow is faster, less error-prone, and our team actually enjoys using the tool.
+              </p>
+              <div class="flex flex-col items-center gap-1">
+                <div class="w-8 h-8 rounded-full bg-indigo-300 mb-1"></div>
+                <p class="font-semibold text-sm">Client Name 1</p>
+                <p class="text-xs text-slate-500">Owner, Small Business</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="min-w-full">
+              <div class="flex justify-center text-amber-400 text-base mb-2">★★★★★</div>
+              <p class="text-slate-800 italic text-base md:text-lg mb-4">
+                “Placeholder review. They migrated our infrastructure to the cloud, set up monitoring,
+                and now we hardly think about servers anymore.”
+              </p>
+              <p class="text-sm text-slate-600 mb-5">
+                Support tickets dropped, performance improved, and everything is documented clearly.
+              </p>
+              <div class="flex flex-col items-center gap-1">
+                <div class="w-8 h-8 rounded-full bg-indigo-300 mb-1"></div>
+                <p class="font-semibold text-sm">Client Name 2</p>
+                <p class="text-xs text-slate-500">Operations Manager</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="min-w-full">
+              <div class="flex justify-center text-amber-400 text-base mb-2">★★★★★</div>
+              <p class="text-slate-800 italic text-base md:text-lg mb-4">
+                “Placeholder review. They integrated AI into our document workflow to extract key fields and flag issues,
+                saving us hours every week.”
+              </p>
+              <p class="text-sm text-slate-600 mb-5">
+                The system sends smart alerts and pushes clean data straight into our existing tools.
+              </p>
+              <div class="flex flex-col items-center gap-1">
+                <div class="w-8 h-8 rounded-full bg-indigo-300 mb-1"></div>
+                <p class="font-semibold text-sm">Client Name 3</p>
+                <p class="text-xs text-slate-500">Founder, Startup</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Controls under the card -->
+        <div class="mt-6 flex flex-col items-center gap-3">
+          <div class="flex items-center gap-3">
+            <button
+              id="testimonial-prev"
+              type="button"
+              class="px-3 py-1.5 text-xs md:text-sm rounded-full border border-slate-300 bg-white hover:bg-slate-100"
+            >
+              ‹ Prev
+            </button>
+            <button
+              id="testimonial-next"
+              type="button"
+              class="px-3 py-1.5 text-xs md:text-sm rounded-full border border-slate-300 bg-white hover:bg-slate-100"
+            >
+              Next ›
+            </button>
+          </div>
+
+          <div class="flex justify-center gap-2">
+            <button
+              class="testimonial-dot w-2.5 h-2.5 rounded-full bg-slate-300"
+              data-index="0"
+              aria-label="Go to slide 1"
+            ></button>
+            <button
+              class="testimonial-dot w-2.5 h-2.5 rounded-full bg-slate-300"
+              data-index="1"
+              aria-label="Go to slide 2"
+            ></button>
+            <button
+              class="testimonial-dot w-2.5 h-2.5 rounded-full bg-slate-300"
+              data-index="2"
+              aria-label="Go to slide 3"
+            ></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 bg-slate-50">
+    <div class="max-w-4xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-bold mb-3">Your trusted technical partner.</h2>
+        <p class="text-slate-600 mb-4">
+          <span class="font-semibold">[Founder Name]</span> started Your Company Name to bridge the gap between
+          enterprise-grade engineering and the realities of small businesses.
+        </p>
+        <p class="text-slate-600 mb-4">
+          We bring experience across cybersecurity, cloud infrastructure, and software engineering to deliver
+          solutions that are secure, maintainable, and actually used by your team.
+        </p>
+        <ul class="text-sm text-slate-700 space-y-2">
+          <li>• Clear communication, no buzzword soup.</li>
+          <li>• Transparent pricing and timelines.</li>
+          <li>• Long-term partnership, not one-off projects.</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6">
+        <h3 class="font-semibold mb-3">What you can expect</h3>
+        <ul class="space-y-2 text-sm text-slate-700">
+          <li>✓ Fast response times</li>
+          <li>✓ Security-first mindset</li>
+          <li>✓ Documentation and knowledge transfer</li>
+          <li>✓ Flexible support plans as you grow</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" class="py-16 bg-indigo-900 text-white">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="mb-8 text-center">
+        <h2 class="text-2xl md:text-3xl font-bold mb-2">
+          Ready to talk about your IT, software, or AI needs?
+        </h2>
+        <p class="text-indigo-100 max-w-2xl mx-auto">
+          Share a bit about your business and what you’re trying to achieve. We’ll follow up with a
+          no-pressure, 30-minute consultation.
+        </p>
+      </div>
+      <form class="bg-white/5 border border-white/10 rounded-2xl p-6 grid md:grid-cols-2 gap-4"
+      method="post"
+      action="{{ url_for('contact_submit') }}">
+
+      <div class="md:col-span-1">
+        <label class="block text-sm mb-1">Name</label>
+        <input
+          type="text"
+          name="name"
+          class="w-full rounded-lg px-3 py-2 text-slate-900 text-sm"
+          placeholder="Your name"
+        />
+      </div>
+
+      <div class="md:col-span-1">
+        <label class="block text-sm mb-1">Email</label>
+        <input
+          type="email"
+          name="email"
+          class="w-full rounded-lg px-3 py-2 text-slate-900 text-sm"
+          placeholder="you@company.com"
+        />
+      </div>
+
+      <div class="md:col-span-1">
+        <label class="block text-sm mb-1">Company</label>
+        <input
+          type="text"
+          name="company"
+          class="w-full rounded-lg px-3 py-2 text-slate-900 text-sm"
+          placeholder="Company name"
+        />
+      </div>
+
+      <div class="md:col-span-1">
+        <label class="block text-sm mb-1">What do you need help with?</label>
+        <select
+          name="topic"
+          class="w-full rounded-lg px-3 py-2 text-slate-900 text-sm"
+        >
+          <option value="managed-it">Managed IT &amp; Support</option>
+          <option value="software">Custom Software / SaaS</option>
+          <option value="cloud">Cloud / DevOps</option>
+          <option value="data-ai">Data &amp; AI Solutions</option>
+          <option value="website">New website</option>
+          <option value="not-sure">Not sure yet</option>
+        </select>
+      </div>
+
+      <div class="md:col-span-2">
+        <label class="block text-sm mb-1">Tell us a bit more</label>
+        <textarea
+          name="message"
+          class="w-full rounded-lg px-3 py-2 text-slate-900 text-sm"
+          rows="4"
+          placeholder="Current challenges, goals, timelines, etc."
+        ></textarea>
+      </div>
+
+      <div class="md:col-span-2 flex justify-between items-center flex-wrap gap-3">
+        <button
+          type="submit"
+          class="px-6 py-2.5 rounded-full bg-white text-indigo-800 font-semibold text-sm hover:bg-indigo-100"
+        >
+          Submit &amp; Request Consultation
+        </button>
+        <p class="text-xs text-indigo-200">
+          No spam, no pressure. Just a real conversation about your needs.
+        </p>
+      </div>
+    </form>
+
+    </div>
+  </section>
+
+  <!-- Testimonial Carousel Script -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const track = document.getElementById("testimonial-track");
+      if (!track) return;
+
+      const dots = Array.from(document.querySelectorAll(".testimonial-dot"));
+      const prevBtn = document.getElementById("testimonial-prev");
+      const nextBtn = document.getElementById("testimonial-next");
+
+      const totalSlides = dots.length;
+      let currentIndex = 0;
+      let autoPlayTimer = null;
+
+      function goToSlide(index) {
+        currentIndex = (index + totalSlides) % totalSlides;
+        const offset = -currentIndex * 100;
+        track.style.transform = `translateX(${offset}%)`;
+
+        dots.forEach((dot, i) => {
+          if (i === currentIndex) {
+            dot.classList.remove("bg-slate-300");
+            dot.classList.add("bg-indigo-500");
+          } else {
+            dot.classList.remove("bg-indigo-500");
+            dot.classList.add("bg-slate-300");
+          }
+        });
+      }
+
+      function nextSlide() {
+        goToSlide(currentIndex + 1);
+      }
+
+      function prevSlide() {
+        goToSlide(currentIndex - 1);
+      }
+
+      // Dot click handlers
+      dots.forEach((dot) => {
+        dot.addEventListener("click", () => {
+          const index = parseInt(dot.getAttribute("data-index"), 10);
+          goToSlide(index);
+          resetAutoPlay();
+        });
+      });
+
+      // Button handlers
+      if (nextBtn) {
+        nextBtn.addEventListener("click", () => {
+          nextSlide();
+          resetAutoPlay();
+        });
+      }
+      if (prevBtn) {
+        prevBtn.addEventListener("click", () => {
+          prevSlide();
+          resetAutoPlay();
+        });
+      }
+
+      function startAutoPlay() {
+        autoPlayTimer = setInterval(nextSlide, 7000); // 7 seconds
+      }
+
+      function resetAutoPlay() {
+        if (autoPlayTimer) clearInterval(autoPlayTimer);
+        startAutoPlay();
+      }
+
+      // Init
+      goToSlide(0);
+      startAutoPlay();
+    });
+  </script>
+{% endblock %}

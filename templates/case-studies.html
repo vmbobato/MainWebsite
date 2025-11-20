@@ -1,0 +1,189 @@
+{% extends "base.html" %}
+
+{% block title %}Your Company Name | Managed IT & Software Solutions{% endblock %}
+{% block meta_description %}
+Managed IT services, custom software, cloud, data solutions, and AI integration for small businesses and startups.
+{% endblock %}
+
+{% block content %}
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-slate-900 to-indigo-700 text-white">
+    <div class="max-w-4xl mx-auto px-4 py-16 md:py-20">
+      <p class="text-xs font-semibold tracking-[0.25em] text-indigo-200 mb-3 uppercase">
+        CASE STUDIES
+      </p>
+      <h1 class="text-3xl md:text-4xl font-bold leading-tight mb-4">
+        Real projects, practical results.
+      </h1>
+      <p class="text-indigo-100 text-sm md:text-base max-w-2xl">
+        Here are a few examples of how we’ve helped small teams modernize their IT, automate manual work,
+        and put their data and AI to use in the real world.
+      </p>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="py-12 bg-white">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-xl md:text-2xl font-bold mb-3">What our projects usually look like</h2>
+      <p class="text-slate-600 text-sm md:text-base mb-4">
+        Most engagements start with a specific pain point — a slow manual process, unreliable systems,
+        or a lack of visibility into what’s happening. We then design a solution that combines the right mix
+        of managed IT, software, cloud, and AI.
+      </p>
+      <p class="text-slate-600 text-sm md:text-base">
+        Names and some details are generalized here, but the problems, approach, and results are representative
+        of the work we do.
+      </p>
+    </div>
+  </section>
+
+  <!-- Case Studies Grid -->
+  <section class="py-8 bg-slate-50">
+    <div class="max-w-5xl mx-auto px-4 space-y-8">
+
+      <!-- Case Study 1 -->
+      <article class="bg-white border border-slate-200 rounded-2xl p-6 md:p-7">
+        <div class="flex flex-wrap justify-between gap-3 mb-3 text-xs text-slate-500">
+          <span class="font-semibold uppercase tracking-wide">Medical Billing • Data &amp; AI</span>
+          <span>Project length: ~8 weeks</span>
+        </div>
+        <h2 class="text-lg md:text-xl font-bold mb-3">
+          Automating document intake for a medical billing company
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-6 text-sm text-slate-700">
+          <div class="md:col-span-1">
+            <h3 class="font-semibold mb-2 text-slate-800">The problem</h3>
+            <p>
+              A small medical billing team was manually reviewing PDFs and faxes to pull out key fields
+              (patient info, procedure codes, dates, amounts) and then re-entering everything into their billing system.
+              It was slow, error-prone, and draining their staff.
+            </p>
+          </div>
+          <div class="md:col-span-1">
+            <h3 class="font-semibold mb-2 text-slate-800">What we built</h3>
+            <ul class="space-y-1">
+              <li>• A secure upload workflow for PDFs and scanned documents</li>
+              <li>• AI-powered extraction of key fields with human review built in</li>
+              <li>• Validation rules and basic anomaly checks before approval</li>
+              <li>• Export into their existing billing software format</li>
+            </ul>
+          </div>
+          <div class="md:col-span-1">
+            <h3 class="font-semibold mb-2 text-slate-800">Results</h3>
+            <ul class="space-y-1">
+              <li>• ~50–60% reduction in time spent per document</li>
+              <li>• Fewer manual data entry errors</li>
+              <li>• Staff freed up to handle more complex cases and communication</li>
+              <li>• Clear audit trail for each document and change</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case Study 2 -->
+      <article class="bg-white border border-slate-200 rounded-2xl p-6 md:p-7">
+        <div class="flex flex-wrap justify-between gap-3 mb-3 text-xs text-slate-500">
+          <span class="font-semibold uppercase tracking-wide">Professional Services • Cloud &amp; Managed IT</span>
+          <span>Project length: ~6 weeks + ongoing</span>
+        </div>
+        <h2 class="text-lg md:text-xl font-bold mb-3">
+          Stabilizing IT and moving core tools to the cloud for a small firm
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-6 text-sm text-slate-700">
+          <div class="md:col-span-1">
+            <h3 class="font-semibold mb-2 text-slate-800">The problem</h3>
+            <p>
+              A 12-person professional services firm was relying on a single on-prem server, ad-hoc backups,
+              and a mix of personal devices for critical work. Downtime and access issues were a recurring theme.
+            </p>
+          </div>
+          <div class="md:col-span-1">
+            <h3 class="font-semibold mb-2 text-slate-800">What we implemented</h3>
+            <ul class="space-y-1">
+              <li>• Assessment of current infrastructure and risks</li>
+              <li>• Migration of key apps and data to a cloud environment</li>
+              <li>• Standardized user accounts, roles, and device policies</li>
+              <li>• Monitoring, patching, and backup routines</li>
+            </ul>
+          </div>
+          <div class="md:col-span-1">
+            <h3 class="font-semibold mb-2 text-slate-800">Results</h3>
+            <ul class="space-y-1">
+              <li>• Fewer “fire drills” and downtime incidents</li>
+              <li>• Easier, more secure remote work for the team</li>
+              <li>• Clear visibility into IT responsibilities and status</li>
+              <li>• A documented, supportable environment for future growth</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case Study 3 -->
+      <article class="bg-white border border-slate-200 rounded-2xl p-6 md:p-7">
+        <div class="flex flex-wrap justify-between gap-3 mb-3 text-xs text-slate-500">
+          <span class="font-semibold uppercase tracking-wide">Startup • Custom Software &amp; AI</span>
+          <span>Project length: ~10 weeks</span>
+        </div>
+        <h2 class="text-lg md:text-xl font-bold mb-3">
+          Building a client portal and automation layer for a growing startup
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-6 text-sm text-slate-700">
+          <div class="md:col-span-1">
+            <h3 class="font-semibold mb-2 text-slate-800">The problem</h3>
+            <p>
+              A small startup was managing clients via email and spreadsheets. Clients had no central place to log in,
+              view status, or upload documents. The team was buried in manual follow-ups and status updates.
+            </p>
+          </div>
+          <div class="md:col-span-1">
+            <h3 class="font-semibold mb-2 text-slate-800">What we built</h3>
+            <ul class="space-y-1">
+              <li>• Secure client portal with login and role-based access</li>
+              <li>• Simple dashboard for active projects and tasks</li>
+              <li>• Document upload and basic e-signature workflow</li>
+              <li>• AI summaries of long threads and notes for internal use</li>
+            </ul>
+          </div>
+          <div class="md:col-span-1">
+            <h3 class="font-semibold mb-2 text-slate-800">Results</h3>
+            <ul class="space-y-1">
+              <li>• Fewer “what’s the status?” emails</li>
+              <li>• Clearer expectations for clients and internal team</li>
+              <li>• Less time spent on repetitive updates and chasing files</li>
+              <li>• A solid foundation to keep iterating on features</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-white">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="text-2xl md:text-3xl font-bold mb-3">
+        Want to see what this could look like for your team?
+      </h2>
+      <p class="text-slate-600 mb-6 text-sm md:text-base">
+        Every business is different, but the pattern is the same: messy, manual, or fragile systems
+        replaced with something more stable, visible, and automated. Let’s talk through your version of that story.
+      </p>
+      <a
+        href="{{ url_for('contact') }}"
+        class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700"
+      >
+        Schedule a free consultation
+      </a>
+    </div>
+  </section>
+
+{% endblock %}
+
+</body>
+</html>
